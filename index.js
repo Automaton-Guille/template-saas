@@ -1,0 +1,1 @@
+// Código de ejemplo para el template SaaS starter con Stripe
